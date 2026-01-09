@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Teams Meeting status (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Teams Meeting status (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
